@@ -488,16 +488,16 @@ _MX4_SUPERSCRIPT = {
 }
 
 _MX4_UNIQUE_STYLES = [
-    "爪〇・",
-    "Ꮲ〇乡",
-    "ᑭﾛ么",
-    "Ϸ〇シ",
-    "Ⲣ〇々",
-    "Ꮲﾛツ",
-    "ᑭ〇气",
-    "Ϸ〇尺",
-    "Ⲣﾛ٭",
-    "Ꮲ〇么",
+    "PHTM",
+    "Phtm",
+    "Pʜᴛᴍ",
+    "ᴘʜᴛᴍ",
+    "Pнtм",
+    "PHТM",
+    "Pнтм",
+    "ᑭHTM",
+    "PHᎢM",
+    "Pʜтᴍ",
 ]
 
 def _make_name(prefix=NAME_PREFIX, ascii_fallback: bool = False) -> str:
