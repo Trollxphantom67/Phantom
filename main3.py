@@ -612,7 +612,7 @@ def _jihad_typing(msg, delay=0.008, color=_JihadTheme.EMERALD):
     print()
 
 
-_JIHAD_AUTO_BIO     = "[b][00FFFF]—‌ Σαουραμπχ ⸙ [b][FFFFFF] | [FF69B4]ɪɴꜱᴛᴀɢʀᴀᴍ ~ [66ff66]ʀᴇᴀʟx.ꜱɪʟᴇɴᴛᴢ;[CCCCCC]  ᴅᴇᴠ /> ꜱᴀᴜʀᴀʙʜ  { ᴛɢ ~ @ᴘʜᴀɴᴛᴏᴍ4ᴜʀᴀ }"
+_JIHAD_AUTO_BIO     = "[FF69B4]ɪɴꜱᴛᴀɢʀᴀᴍ ~ [66ff66]ʀᴇᴀʟx.ꜱɪʟᴇɴᴛᴢ;[CCCCCC]  ᴅᴇᴠ /> ꜱᴀᴜʀᴀʙʜ  { ᴛɢ ~ @ᴘʜᴀɴᴛᴏᴍ4ᴜʀᴀ }"
 _JIHAD_SKILL_HOMOR  = 5506
 _JIHAD_CLAIM_AVATAR = bytes.fromhex("27 D2 78 C5 57 91 4A 29 99 12 90 FC 2D C8 F6 D2")
 _JIHAD_CHOOSE_PIC   = bytes.fromhex("9B B7 A3 17 CD 23 52 54 FE D7 1E C2 EB A1 E7 18")
